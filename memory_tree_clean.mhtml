@@ -1,0 +1,362 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/LEENA/Downloads/memory_tree_clean.html
+Subject: 
+Date: Sun, 28 Jun 2026 21:49:03 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--NaVEdsUOLFsoPaaLgXzzeZNDcmuAFz0N75CVTIVA0r----"
+
+
+------MultipartBoundary--NaVEdsUOLFsoPaaLgXzzeZNDcmuAFz0N75CVTIVA0r----
+Content-Type: text/html
+Content-ID: <frame-42EEDF1D7EDE4D7DBE06979F81141D79@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/LEENA/Downloads/memory_tree_clean.html
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-173565=
+5a-c5e9-45e7-8b10-33548139fa4f@mhtml.blink" />
+
+</head><body><div class=3D"wrap">
+<div class=3D"tree">
+
+  <!-- ROOT -->
+  <div class=3D"node n-root">Memory</div>
+  <div style=3D"height:20px;width:1.5px;background:#B4B2A9"></div>
+
+  <!-- Horizontal split line -->
+  <div style=3D"display:flex;align-items:center;justify-content:center;widt=
+h:700px">
+    <div style=3D"height:1.5px;flex:1;background:#B4B2A9"></div>
+    <div style=3D"width:1.5px;height:1.5px;background:#B4B2A9"></div>
+    <div style=3D"height:1.5px;flex:1;background:#B4B2A9"></div>
+  </div>
+
+  <!-- Level 1: Primary + Secondary -->
+  <div class=3D"top-split">
+
+    <!-- =3D=3D=3D=3D=3D PRIMARY SIDE =3D=3D=3D=3D=3D -->
+    <div class=3D"col">
+      <div style=3D"height:20px;width:1.5px;background:#B4B2A9"></div>
+      <div class=3D"node n-pri">Primary memory<span class=3D"sub">Fast =C2=
+=B7 directly with CPU</span></div>
+      <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+
+      <!-- Horizontal bar for RAM / Cache / ROM -->
+      <div style=3D"display:flex;align-items:flex-start;justify-content:cen=
+ter;gap:0">
+        <!-- Left line -->
+        <div style=3D"display:flex;flex-direction:column;align-items:flex-e=
+nd">
+          <div style=3D"height:1.5px;width:90px;background:#B4B2A9;margin-t=
+op:0"></div>
+        </div>
+        <!-- Center line -->
+        <div style=3D"display:flex;flex-direction:column;align-items:center=
+">
+          <div style=3D"height:1.5px;width:1.5px;background:#B4B2A9"></div>
+        </div>
+        <!-- Right line -->
+        <div style=3D"display:flex;flex-direction:column;align-items:flex-s=
+tart">
+          <div style=3D"height:1.5px;width:90px;background:#B4B2A9"></div>
+        </div>
+      </div>
+
+      <!-- RAM, Cache, ROM row -->
+      <div style=3D"display:flex;gap:16px;align-items:flex-start;justify-co=
+ntent:center">
+
+        <!-- RAM -->
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">RAM<span class=3D"sub">Random Access Me=
+mory</span><span class=3D"sub">Volatile =C2=B7 temporary</span></div>
+          <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></div>
+          <!-- SRAM / DRAM -->
+          <div style=3D"display:flex;gap:0;align-items:flex-start">
+            <div style=3D"height:1.5px;width:50px;background:#B4B2A9;margin=
+-top:0"></div>
+            <div style=3D"height:1.5px;width:50px;background:#B4B2A9"></div=
+>
+          </div>
+          <div style=3D"display:flex;gap:8px;align-items:flex-start">
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">SRAM<span class=3D"sub">Static RAM=
+</span><span class=3D"sub">Fast =C2=B7 no refresh</span><span class=3D"sub"=
+>eg: Cache chip</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">DRAM<span class=3D"sub">Dynamic RA=
+M</span><span class=3D"sub">Needs refresh</span><span class=3D"sub">eg: Mai=
+n memory</span></div>
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <!-- DDR types under DRAM -->
+              <div style=3D"display:flex;gap:4px;flex-wrap:wrap;justify-con=
+tent:center;max-width:200px">
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">SDRAM</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">DDR1</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">DDR2</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">DDR3</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">DDR4</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">DDR5</div>
+                <div class=3D"node n-leaf" style=3D"font-size:10px;padding:=
+3px 7px">RDRAM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cache -->
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">Cache<span class=3D"sub">Fastest memory=
+</span><span class=3D"sub">Inside/near CPU</span></div>
+          <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></div>
+          <div style=3D"display:flex;gap:4px">
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">L1<span class=3D"sub">Fastest</spa=
+n><span class=3D"sub">per core</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">L2<span class=3D"sub">Medium</span=
+><span class=3D"sub">per core</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">L3<span class=3D"sub">Largest</spa=
+n><span class=3D"sub">shared</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROM -->
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">ROM<span class=3D"sub">Read Only Memory=
+</span><span class=3D"sub">Non-volatile =C2=B7 permanent</span></div>
+          <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></div>
+          <div style=3D"display:flex;gap:4px;flex-wrap:wrap;justify-content=
+:center;max-width:280px">
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">MROM<span class=3D"sub">Masked ROM=
+</span><span class=3D"sub">Fixed at factory</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">PROM<span class=3D"sub">Programmab=
+le</span><span class=3D"sub">Written once</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">EPROM<span class=3D"sub">Erasable<=
+/span><span class=3D"sub">UV light erases</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:12px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">EEPROM<span class=3D"sub">Elec. Er=
+asable</span><span class=3D"sub">Electric erases</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- =3D=3D=3D=3D=3D SECONDARY SIDE =3D=3D=3D=3D=3D -->
+    <div class=3D"col">
+      <div style=3D"height:20px;width:1.5px;background:#B4B2A9"></div>
+      <div class=3D"node n-sec">Secondary memory<span class=3D"sub">Permane=
+nt =C2=B7 large storage</span></div>
+      <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+
+      <!-- 4 types of secondary -->
+      <div style=3D"display:flex;gap:12px;align-items:flex-start;justify-co=
+ntent:center">
+
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">Magnetic tape<span class=3D"sub">Sequen=
+tial access</span><span class=3D"sub">Cheapest storage</span></div>
+          <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-leaf">eg: Data backup<span class=3D"sub">Ban=
+ks, govt archives</span></div>
+        </div>
+
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">Magnetic disk<span class=3D"sub">Spinni=
+ng platters</span><span class=3D"sub">Random access</span></div>
+          <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-leaf">HDD<span class=3D"sub">Hard Disk Drive=
+</span><span class=3D"sub">500GB=E2=80=934TB</span></div>
+        </div>
+
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">Optical disk<span class=3D"sub">Laser r=
+eads/writes</span><span class=3D"sub">Portable</span></div>
+          <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div style=3D"display:flex;gap:4px">
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">CD<span class=3D"sub">700 MB</span=
+></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">DVD<span class=3D"sub">4.7 GB</spa=
+n></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">Blu-ray<span class=3D"sub">25 GB</=
+span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class=3D"col">
+          <div style=3D"height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class=3D"node n-sub">Flash memory<span class=3D"sub">No movi=
+ng parts</span><span class=3D"sub">Fast =C2=B7 compact</span></div>
+          <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div style=3D"display:flex;gap:4px;flex-wrap:wrap;justify-content=
+:center">
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">SSD<span class=3D"sub">Solid State=
+ Drive</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">USB drive<span class=3D"sub">Pen d=
+rive</span></div>
+            </div>
+            <div class=3D"col">
+              <div style=3D"height:10px;width:1.5px;background:#B4B2A9"></d=
+iv>
+              <div class=3D"node n-leaf">Memory card<span class=3D"sub">SD =
+card</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LEGEND -->
+  <div class=3D"legend">
+    <div class=3D"leg-item"><div class=3D"leg-dot" style=3D"background:#E1F=
+5EE;border:1.5px solid #1D9E75"></div>Root</div>
+    <div class=3D"leg-item"><div class=3D"leg-dot" style=3D"background:#EEE=
+DFE;border:1.5px solid #534AB7"></div>Primary memory</div>
+    <div class=3D"leg-item"><div class=3D"leg-dot" style=3D"background:#FAE=
+EDA;border:1.5px solid #854F0B"></div>Secondary memory</div>
+    <div class=3D"leg-item"><div class=3D"leg-dot" style=3D"background:#F1E=
+FE8;border:1px solid #B4B2A9"></div>Sub-types</div>
+    <div class=3D"leg-item"><div class=3D"leg-dot" style=3D"background:#fff=
+;border:1px solid #D3D1C7"></div>Leaf nodes (examples)</div>
+  </div>
+
+</div>
+</div>
+</body></html>
+------MultipartBoundary--NaVEdsUOLFsoPaaLgXzzeZNDcmuAFz0N75CVTIVA0r----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-1735655a-c5e9-45e7-8b10-33548139fa4f@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; font-family: var(--f=
+ont-sans); }
+
+.wrap { padding: 16px 0px; overflow-x: auto; }
+
+.tree { display: flex; flex-direction: column; align-items: center; gap: 0p=
+x; min-width: 900px; }
+
+.node { border-radius: 8px; text-align: center; padding: 7px 14px; font-siz=
+e: 13px; font-weight: 500; white-space: nowrap; position: relative; }
+
+.n-root { background: rgb(225, 245, 238); color: rgb(8, 80, 65); border: 1.=
+5px solid rgb(29, 158, 117); font-size: 15px; padding: 10px 32px; }
+
+.n-pri { background: rgb(238, 237, 254); color: rgb(60, 52, 137); border: 1=
+.5px solid rgb(83, 74, 183); font-size: 13px; padding: 8px 24px; }
+
+.n-sec { background: rgb(250, 238, 218); color: rgb(99, 56, 6); border: 1.5=
+px solid rgb(133, 79, 11); font-size: 13px; padding: 8px 24px; }
+
+.n-sub { background: rgb(241, 239, 232); color: rgb(68, 68, 65); border: 1p=
+x solid rgb(180, 178, 169); font-size: 12px; padding: 6px 12px; }
+
+.n-leaf { background: rgb(255, 255, 255); color: rgb(44, 44, 42); border: 1=
+px solid rgb(211, 209, 199); font-size: 11px; padding: 5px 10px; border-rad=
+ius: 6px; }
+
+.sub { font-size: 10px; font-weight: 400; color: inherit; opacity: 0.75; di=
+splay: block; margin-top: 2px; }
+
+.row { display: flex; align-items: flex-start; justify-content: center; gap=
+: 20px; }
+
+.col { display: flex; flex-direction: column; align-items: center; gap: 0px=
+; }
+
+.vline { width: 1.5px; background: rgb(180, 178, 169); flex-shrink: 0; }
+
+.hline { height: 1.5px; background: rgb(180, 178, 169); flex-shrink: 0; }
+
+.connector { display: flex; flex-direction: column; align-items: center; }
+
+.branch-row { display: flex; align-items: flex-start; justify-content: cent=
+er; }
+
+.branch-col { display: flex; flex-direction: column; align-items: center; }
+
+.top-split { display: flex; justify-content: center; align-items: flex-star=
+t; gap: 80px; margin-top: 0px; }
+
+.section-label { font-size: 11px; color: var(--text-secondary); text-align:=
+ center; margin-top: 12px; font-style: italic; }
+
+.legend { display: flex; gap: 16px; justify-content: center; flex-wrap: wra=
+p; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgb(211, 209,=
+ 199); }
+
+.leg-item { display: flex; align-items: center; gap: 6px; font-size: 11px; =
+color: var(--text-secondary); }
+
+.leg-dot { width: 12px; height: 12px; border-radius: 3px; }
+------MultipartBoundary--NaVEdsUOLFsoPaaLgXzzeZNDcmuAFz0N75CVTIVA0r------
