@@ -1,0 +1,229 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:var(--font-sans)}
+.wrap{padding:16px 0;overflow-x:auto}
+.tree{display:flex;flex-direction:column;align-items:center;gap:0;min-width:900px}
+.node{border-radius:8px;text-align:center;padding:7px 14px;font-size:13px;font-weight:500;white-space:nowrap;position:relative}
+.n-root{background:#E1F5EE;color:#085041;border:1.5px solid #1D9E75;font-size:15px;padding:10px 32px}
+.n-pri{background:#EEEDFE;color:#3C3489;border:1.5px solid #534AB7;font-size:13px;padding:8px 24px}
+.n-sec{background:#FAEEDA;color:#633806;border:1.5px solid #854F0B;font-size:13px;padding:8px 24px}
+.n-sub{background:#F1EFE8;color:#444441;border:1px solid #B4B2A9;font-size:12px;padding:6px 12px}
+.n-leaf{background:#fff;color:#2C2C2A;border:1px solid #D3D1C7;font-size:11px;padding:5px 10px;border-radius:6px}
+.sub{font-size:10px;font-weight:400;color:inherit;opacity:0.75;display:block;margin-top:2px}
+.row{display:flex;align-items:flex-start;justify-content:center;gap:20px}
+.col{display:flex;flex-direction:column;align-items:center;gap:0}
+.vline{width:1.5px;background:#B4B2A9;flex-shrink:0}
+.hline{height:1.5px;background:#B4B2A9;flex-shrink:0}
+.connector{display:flex;flex-direction:column;align-items:center}
+.branch-row{display:flex;align-items:flex-start;justify-content:center}
+.branch-col{display:flex;flex-direction:column;align-items:center}
+.top-split{display:flex;justify-content:center;align-items:flex-start;gap:80px;margin-top:0}
+.section-label{font-size:11px;color:var(--text-secondary);text-align:center;margin-top:12px;font-style:italic}
+.legend{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid #D3D1C7}
+.leg-item{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text-secondary)}
+.leg-dot{width:12px;height:12px;border-radius:3px}
+</style>
+
+<div class="wrap">
+<div class="tree">
+
+  <!-- ROOT -->
+  <div class="node n-root">Memory</div>
+  <div style="height:20px;width:1.5px;background:#B4B2A9"></div>
+
+  <!-- Horizontal split line -->
+  <div style="display:flex;align-items:center;justify-content:center;width:700px">
+    <div style="height:1.5px;flex:1;background:#B4B2A9"></div>
+    <div style="width:1.5px;height:1.5px;background:#B4B2A9"></div>
+    <div style="height:1.5px;flex:1;background:#B4B2A9"></div>
+  </div>
+
+  <!-- Level 1: Primary + Secondary -->
+  <div class="top-split">
+
+    <!-- ===== PRIMARY SIDE ===== -->
+    <div class="col">
+      <div style="height:20px;width:1.5px;background:#B4B2A9"></div>
+      <div class="node n-pri">Primary memory<span class="sub">Fast · directly with CPU</span></div>
+      <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+
+      <!-- Horizontal bar for RAM / Cache / ROM -->
+      <div style="display:flex;align-items:flex-start;justify-content:center;gap:0">
+        <!-- Left line -->
+        <div style="display:flex;flex-direction:column;align-items:flex-end">
+          <div style="height:1.5px;width:90px;background:#B4B2A9;margin-top:0"></div>
+        </div>
+        <!-- Center line -->
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="height:1.5px;width:1.5px;background:#B4B2A9"></div>
+        </div>
+        <!-- Right line -->
+        <div style="display:flex;flex-direction:column;align-items:flex-start">
+          <div style="height:1.5px;width:90px;background:#B4B2A9"></div>
+        </div>
+      </div>
+
+      <!-- RAM, Cache, ROM row -->
+      <div style="display:flex;gap:16px;align-items:flex-start;justify-content:center">
+
+        <!-- RAM -->
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">RAM<span class="sub">Random Access Memory</span><span class="sub">Volatile · temporary</span></div>
+          <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+          <!-- SRAM / DRAM -->
+          <div style="display:flex;gap:0;align-items:flex-start">
+            <div style="height:1.5px;width:50px;background:#B4B2A9;margin-top:0"></div>
+            <div style="height:1.5px;width:50px;background:#B4B2A9"></div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start">
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">SRAM<span class="sub">Static RAM</span><span class="sub">Fast · no refresh</span><span class="sub">eg: Cache chip</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">DRAM<span class="sub">Dynamic RAM</span><span class="sub">Needs refresh</span><span class="sub">eg: Main memory</span></div>
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <!-- DDR types under DRAM -->
+              <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:center;max-width:200px">
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">SDRAM</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">DDR1</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">DDR2</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">DDR3</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">DDR4</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">DDR5</div>
+                <div class="node n-leaf" style="font-size:10px;padding:3px 7px">RDRAM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cache -->
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">Cache<span class="sub">Fastest memory</span><span class="sub">Inside/near CPU</span></div>
+          <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+          <div style="display:flex;gap:4px">
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">L1<span class="sub">Fastest</span><span class="sub">per core</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">L2<span class="sub">Medium</span><span class="sub">per core</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">L3<span class="sub">Largest</span><span class="sub">shared</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROM -->
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">ROM<span class="sub">Read Only Memory</span><span class="sub">Non-volatile · permanent</span></div>
+          <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+          <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:center;max-width:280px">
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">MROM<span class="sub">Masked ROM</span><span class="sub">Fixed at factory</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">PROM<span class="sub">Programmable</span><span class="sub">Written once</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">EPROM<span class="sub">Erasable</span><span class="sub">UV light erases</span></div>
+            </div>
+            <div class="col">
+              <div style="height:12px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">EEPROM<span class="sub">Elec. Erasable</span><span class="sub">Electric erases</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===== SECONDARY SIDE ===== -->
+    <div class="col">
+      <div style="height:20px;width:1.5px;background:#B4B2A9"></div>
+      <div class="node n-sec">Secondary memory<span class="sub">Permanent · large storage</span></div>
+      <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+
+      <!-- 4 types of secondary -->
+      <div style="display:flex;gap:12px;align-items:flex-start;justify-content:center">
+
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">Magnetic tape<span class="sub">Sequential access</span><span class="sub">Cheapest storage</span></div>
+          <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-leaf">eg: Data backup<span class="sub">Banks, govt archives</span></div>
+        </div>
+
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">Magnetic disk<span class="sub">Spinning platters</span><span class="sub">Random access</span></div>
+          <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-leaf">HDD<span class="sub">Hard Disk Drive</span><span class="sub">500GB–4TB</span></div>
+        </div>
+
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">Optical disk<span class="sub">Laser reads/writes</span><span class="sub">Portable</span></div>
+          <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div style="display:flex;gap:4px">
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">CD<span class="sub">700 MB</span></div>
+            </div>
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">DVD<span class="sub">4.7 GB</span></div>
+            </div>
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">Blu-ray<span class="sub">25 GB</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div style="height:16px;width:1.5px;background:#B4B2A9"></div>
+          <div class="node n-sub">Flash memory<span class="sub">No moving parts</span><span class="sub">Fast · compact</span></div>
+          <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+          <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:center">
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">SSD<span class="sub">Solid State Drive</span></div>
+            </div>
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">USB drive<span class="sub">Pen drive</span></div>
+            </div>
+            <div class="col">
+              <div style="height:10px;width:1.5px;background:#B4B2A9"></div>
+              <div class="node n-leaf">Memory card<span class="sub">SD card</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LEGEND -->
+  <div class="legend">
+    <div class="leg-item"><div class="leg-dot" style="background:#E1F5EE;border:1.5px solid #1D9E75"></div>Root</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#EEEDFE;border:1.5px solid #534AB7"></div>Primary memory</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#FAEEDA;border:1.5px solid #854F0B"></div>Secondary memory</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#F1EFE8;border:1px solid #B4B2A9"></div>Sub-types</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#fff;border:1px solid #D3D1C7"></div>Leaf nodes (examples)</div>
+  </div>
+
+</div>
+</div>
